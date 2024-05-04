@@ -1,6 +1,3 @@
-Welcome to the TicTacToe wiki!
-
-
 All the basic functions are working great!
 
 Upcoming:
